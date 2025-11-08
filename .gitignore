@@ -6,3 +6,5 @@ node_modules/
 *.txt
 .env
 .env.test
+loom_video_*.mp4
+loom_video_*.vtt
