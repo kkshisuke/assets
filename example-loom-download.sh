@@ -1,0 +1,25 @@
+#!/bin/bash
+# Example script to download Loom videos
+# Usage: ./example-loom-download.sh
+
+echo "Loom Video Downloader - Example Script"
+echo "======================================="
+echo ""
+echo "This script demonstrates how to use the Loom downloader."
+echo ""
+echo "Examples:"
+echo ""
+echo "1. Basic download:"
+echo "   npm run loom-download -- https://www.loom.com/share/YOUR_VIDEO_ID"
+echo ""
+echo "2. Download to specific directory:"
+echo "   npm run loom-download -- https://www.loom.com/share/YOUR_VIDEO_ID -o ./videos"
+echo ""
+echo "3. Download with custom filename:"
+echo "   npm run loom-download -- https://www.loom.com/share/YOUR_VIDEO_ID -f my-video.mp4"
+echo ""
+echo "4. Show help:"
+echo "   npm run loom-download -- --help"
+echo ""
+echo "Replace YOUR_VIDEO_ID with the actual Loom video ID from your URL."
+echo ""
